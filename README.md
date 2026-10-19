@@ -1,46 +1,46 @@
 # Tiju Raju Lukose
 
-**Software engineer building production AI systems.** I work on LLM-powered backends — retrieval, agents, model orchestration — and care most about the parts that make them trustworthy: evaluation, observability, safety and cost.
+**Software engineer who builds AI systems that run in production.** Most of my work is on LLM backends: retrieval, agents and model orchestration. I care a lot about the parts that make them reliable, like evaluation, monitoring, safety and cost.
 
-Currently at **Hexaware Technologies**, building GenAI and RAG services for financial-services clients. Based in India.
+I work at **Hexaware Technologies**, where I build GenAI and RAG services for financial services clients. Based in India.
 
 [LinkedIn](https://www.linkedin.com/in/tiju-lukose/) · [LeetCode](https://leetcode.com/tijulukose/) · [Email](mailto:tijulukose0402@gmail.com)
 
 ---
 
-### Now
+### What I'm building now
 
-Building six open-source AI systems end to end. Each one ships with a live demo, a public benchmark, and a write-up of where it fails — not just where it works. Repositories appear here as each project goes live.
+Six open source AI projects, each built end to end. Every project gets a live demo, a public benchmark and an honest note on where it falls short. I'll link each repo here once it's live.
 
-| # | Project | What it demonstrates | Stack | Status |
+| # | Project | What it shows | Stack | Status |
 |---|---|---|---|---|
-| 01 | **Text-to-SQL Data Analyst Agent** | Schema retrieval, self-repairing SQL, parser-enforced read-only safety, row-level security; BIRD Mini-Dev benchmark | LangGraph · FastAPI · Postgres/pgvector · Next.js | Building |
-| 02 | **LLM Gateway** | OpenAI-compatible proxy with routing, fallbacks, budgets and semantic caching; load and chaos tested | FastAPI · Redis · Kubernetes · OpenTelemetry | Planned |
-| 03 | **GST Invoice Extractor** | A fine-tuned open vision-language model vs frontier APIs on Indian GST invoices — accuracy, cost, latency | PyTorch · PEFT · vLLM · Next.js | Planned |
-| 04 | **Issue-to-PR Coding Agent** | A sandboxed GitHub App that turns issues into tested draft PRs; SWE-bench Verified Mini | Python · Docker · GitHub Apps | Planned |
-| 05 | **Agent Memory Service** | Long-term memory with time-aware facts, provenance and erasure; LongMemEval benchmark | Postgres · MCP · Cloud Run | Planned |
-| 06 | **Voice Receptionist** | Real-time Hindi / English / Marathi voice agent with a measured latency budget | Pipecat · Sarvam · FastAPI | Planned |
+| 01 | **Text-to-SQL Data Analyst Agent** | Finds the right tables, fixes its own SQL errors, only runs safe read-only queries. Benchmarked on BIRD Mini-Dev | LangGraph · FastAPI · Postgres/pgvector · Next.js | Building |
+| 02 | **LLM Gateway** | One OpenAI-compatible API in front of many model providers, with routing, fallbacks, budgets and caching. Load and failure tested | FastAPI · Redis · Kubernetes · OpenTelemetry | Planned |
+| 03 | **GST Invoice Extractor** | A small fine-tuned open model compared with top commercial APIs on Indian GST invoices: accuracy, cost and speed | PyTorch · PEFT · vLLM · Next.js | Planned |
+| 04 | **Issue-to-PR Coding Agent** | A GitHub App that reads an issue, fixes the code in a sandbox and opens a tested draft PR. Benchmarked on SWE-bench Verified Mini | Python · Docker · GitHub Apps | Planned |
+| 05 | **Agent Memory Service** | Long-term memory for AI assistants that tracks when facts change and can fully delete a user's data. Benchmarked on LongMemEval | Postgres · MCP · Cloud Run | Planned |
+| 06 | **Voice Receptionist** | A real-time voice agent that books clinic appointments in Hindi, English and Marathi | Pipecat · Sarvam · FastAPI | Planned |
 
 ### Experience
 
-**Hexaware Technologies** — Software Engineer, Full Stack · May 2024 – present
+**Hexaware Technologies**, Software Engineer (Full Stack), May 2024 to present
 
-- Built FastAPI and Django REST services powering RAG document retrieval for financial-services clients — 50 endpoints across 5 microservices, ~70,000 requests a day.
-- Put OpenAI, Azure OpenAI and Hugging Face models behind one service layer with retries, fallback and cost-aware routing; Pinecone and FAISS retrieval over 25,000 documents cut per-query token spend by 40%.
-- Automated releases with GitHub Actions — from 3 days to 15 minutes — and ran services on AWS ECS/Fargate at 99.9% uptime through 3× traffic spikes.
+- Built FastAPI and Django REST services for RAG document search used by financial services clients. 50 endpoints across 5 microservices, about 70,000 requests a day.
+- Put OpenAI, Azure OpenAI and Hugging Face models behind one service with retries, fallbacks and cost-aware routing. Search over 25,000 documents with Pinecone and FAISS cut token spend per query by 40%.
+- Automated releases with GitHub Actions, taking them from 3 days to 15 minutes. Ran services on AWS ECS/Fargate at 99.9% uptime through 3x traffic spikes.
 
-### Toolbox
+### Tools I use
 
-**Languages** · Python, TypeScript, SQL  
-**AI** · LLM APIs (OpenAI, Azure OpenAI, Anthropic), RAG, embeddings and vector search (pgvector, Pinecone, FAISS), LangChain, LangGraph, MCP, evaluation  
-**Backend** · FastAPI, Django REST Framework, Pydantic, PostgreSQL, Redis  
-**Frontend** · React, Next.js  
-**Cloud & DevOps** · AWS (ECS/Fargate, EC2, Lambda, S3, RDS), Docker, GitHub Actions
+**Languages:** Python, TypeScript, SQL  
+**AI:** OpenAI, Azure OpenAI and Anthropic APIs, RAG, vector search (pgvector, Pinecone, FAISS), LangChain, LangGraph, MCP, evals  
+**Backend:** FastAPI, Django REST Framework, Pydantic, PostgreSQL, Redis  
+**Frontend:** React, Next.js  
+**Cloud and DevOps:** AWS (ECS/Fargate, EC2, Lambda, S3, RDS), Docker, GitHub Actions
 
-### Recognition
+### Awards
 
-- Winner — Shark Tank for GenAI in Financial Services hackathon, Hexaware (2024)
-- Winner — EcoFuelers hackathon, Hexaware (2025)
-- 400+ algorithmic problems solved across LeetCode, GeeksforGeeks and Codeforces
+- Winner, Shark Tank for GenAI in Financial Services hackathon at Hexaware (2024)
+- Winner, EcoFuelers hackathon at Hexaware (2025)
+- Solved 400+ problems on LeetCode, GeeksforGeeks and Codeforces
 
-B.E. Computer Science & Engineering, Indira College of Engineering and Management, Pune (2023)
+B.E. in Computer Science and Engineering, Indira College of Engineering and Management, Pune (2023)
