@@ -23,9 +23,9 @@ Six open source AI projects, each built end to end. Every project gets a live de
 
 ### Experience
 
-**Hexaware Technologies**, Software Engineer (Full Stack), May 2024 to present
+**Hexaware Technologies**, Software Engineer, May 2024 to present
 
-- Built FastAPI and Django REST services for RAG document search used by financial services clients. 50 endpoints across 5 microservices, about 70,000 requests a day.
+- Built FastAPI services for RAG document search used by financial services clients. 50 endpoints across 5 microservices, about 70,000 requests a day.
 - Put OpenAI, Azure OpenAI and Hugging Face models behind one service with retries, fallbacks and cost-aware routing. Search over 25,000 documents with Pinecone and FAISS cut token spend per query by 40%.
 - Automated releases with GitHub Actions, taking them from 3 days to 15 minutes. Ran services on AWS ECS/Fargate at 99.9% uptime through 3x traffic spikes.
 
@@ -33,7 +33,7 @@ Six open source AI projects, each built end to end. Every project gets a live de
 
 **Languages:** Python, TypeScript, SQL  
 **AI:** OpenAI, Azure OpenAI and Anthropic APIs, RAG, vector search (pgvector, Pinecone, FAISS), LangChain, LangGraph, MCP, evals  
-**Backend:** FastAPI, Django REST Framework, Pydantic, PostgreSQL, Redis  
+**Backend:** FastAPI, Pydantic, PostgreSQL, Redis  
 **Frontend:** React, Next.js  
 **Cloud and DevOps:** AWS (ECS/Fargate, EC2, Lambda, S3, RDS), Docker, GitHub Actions
 
