@@ -1,4 +1,4 @@
-# Tiju Raju Lukose
+# Tiju Lukose
 
 **Software engineer who builds AI systems that run in production.** Most of my work is on LLM backends: retrieval, agents and model orchestration. I care a lot about the parts that make them reliable, like evaluation, monitoring, safety and cost.
 
