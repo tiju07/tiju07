@@ -4,22 +4,26 @@
 
 I work at **Hexaware Technologies**, where I build GenAI and RAG services for financial services clients. Based in India.
 
-[LinkedIn](https://www.linkedin.com/in/tiju-lukose/) · [LeetCode](https://leetcode.com/tijulukose/) · [Email](mailto:tijulukose0402@gmail.com)
+[Portfolio](https://tiju-lukose.pages.dev) · [LinkedIn](https://www.linkedin.com/in/tiju-lukose/) · [LeetCode](https://leetcode.com/tijulukose/) · [Email](mailto:tijulukose0402@gmail.com)
 
 ---
 
-### What I'm building now
+### Projects
 
-Six open source AI projects, each built end to end. Every project gets a live demo, a public benchmark and an honest note on where it falls short. I'll link each repo here once it's live.
+Ten open source AI projects, each with a live demo. The demos are static builds that run on simulated or synthetic data in your browser. ClaimLane, TrailKeep, IndicShield and Junctor are front end only. The other six repos also include backend code.
 
-| # | Project | What it shows | Stack | Status |
-|---|---|---|---|---|
-| 01 | **Text-to-SQL Data Analyst Agent** | Finds the right tables, fixes its own SQL errors, only runs safe read-only queries. Benchmarked on BIRD Mini-Dev | LangGraph · FastAPI · Postgres/pgvector · Next.js | Building |
-| 02 | **LLM Gateway** | One OpenAI-compatible API in front of many model providers, with routing, fallbacks, budgets and caching. Load and failure tested | FastAPI · Redis · Kubernetes · OpenTelemetry | Planned |
-| 03 | **GST Invoice Extractor** | A small fine-tuned open model compared with top commercial APIs on Indian GST invoices: accuracy, cost and speed | PyTorch · PEFT · vLLM · Next.js | Planned |
-| 04 | **Issue-to-PR Coding Agent** | A GitHub App that reads an issue, fixes the code in a sandbox and opens a tested draft PR. Benchmarked on SWE-bench Verified Mini | Python · Docker · GitHub Apps | Planned |
-| 05 | **Agent Memory Service** | Long-term memory for AI assistants that tracks when facts change and can fully delete a user's data. Benchmarked on LongMemEval | Postgres · MCP · Cloud Run | Planned |
-| 06 | **Voice Receptionist** | A real-time voice agent that books clinic appointments in Hindi, English and Marathi | Pipecat · Sarvam · FastAPI | Planned |
+| Project | What it does | Links |
+|---|---|---|
+| **ClaimLane** | A copilot for a hospital cashless insurance desk | [Live demo](https://claimlane.pages.dev) · [Code](https://github.com/tiju07/claimlane) |
+| **TrailKeep** | Audit-trail review by exception for pharma quality control labs | [Live demo](https://trailkeep.pages.dev) · [Code](https://github.com/tiju07/trailkeep) |
+| **IndicShield** | Redacts Indian personal data before it reaches an LLM, with two-person data requests | [Live demo](https://indicshield.pages.dev) · [Code](https://github.com/tiju07/indicshield) |
+| **SQL Analyst** | Ask a database in plain English. Text-to-SQL agent with schema RAG, a SQL guard and row-level security | [Live demo](https://sql-analyst.pages.dev) · [Code](https://github.com/tiju07/sql-analyst) |
+| **Junctor** | One OpenAI-compatible API with routing, fallbacks, caching and budgets | [Live demo](https://junctor.pages.dev) · [Code](https://github.com/tiju07/junctor) |
+| **InvoiceLens** | Reads Indian GST invoices into checked JSON, with human review for failed checks | [Live demo](https://invoicelens.pages.dev) · [Code](https://github.com/tiju07/invoicelens) |
+| **Mergewright** | Label an issue, get back a tested draft pull request | [Live demo](https://mergewright.pages.dev) · [Code](https://github.com/tiju07/mergewright) |
+| **Recallr** | Long-term memory for AI agents, with facts that expire when they stop being true | [Live demo](https://recallr.pages.dev) · [Code](https://github.com/tiju07/recallr) |
+| **Ringwell** | A voice receptionist for a clinic in Hindi, Marathi and English | [Live demo](https://ringwell.pages.dev) · [Code](https://github.com/tiju07/ringwell) |
+| **RedRange** | A red-team lab for AI agents you own, with evidence for every finding | [Live demo](https://redrange.pages.dev) · [Code](https://github.com/tiju07/redrange) |
 
 ### Experience
 
